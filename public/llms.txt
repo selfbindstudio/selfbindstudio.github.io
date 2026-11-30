@@ -1,0 +1,22 @@
+# SelfBind: Strict App Blocker & Clean Browser for Android
+
+> SelfBind is a privacy-first Android digital detox and focus app engineered to eliminate doomscrolling, break compulsive phone habits, and protect mental focus with zero cloud tracking.
+
+## Core Features
+- **Impulse Guard**: Interrupts reflex app launches (like Instagram, TikTok, Shorts) with a customizable 10-second mindful breathing pause, motivational reflections, and automatic media muting to dissolve compulsive habits.
+- **Strict App Blocker (LockIn)**: Unbreakable lock sessions with a 3-second deliberate hold requirement and irreversible emergency unlock friction to prevent impulse override.
+- **Distraction-Free Clean Browser**: Built-in, privacy-centric browser with enforced SafeSearch, aggressive tracker and ad blocking, and no algorithm feeds.
+- **Recurring Schedules & Quotas**: Set daily screen time limits per app and recurring focus schedules for deep work, study sessions, and bedtime.
+- **100% On-Device Privacy**: No accounts required, no telemetry, no cloud servers. All rules and usage statistics are stored strictly on-device in Android Room SQLite.
+
+## Technical Details
+- Platform: Android (Phone and Tablet)
+- Architecture: Kotlin / Jetpack Compose, Android Room Database, Accessibility & UsageStats Services
+- Developer / Studio: SelfBind Studio
+- Support Contact: vishnuaravind.mech@gmail.com
+
+## Official Links
+- Official Website: https://selfbindstudio.github.io/
+- Google Play Store: https://play.google.com/store/apps/details?id=com.selfbind.app
+- Privacy Policy: https://sites.google.com/view/selfbind-privacy/
+- GitHub Source: https://github.com/VISHNU-ARAVIND-99/LockIn
